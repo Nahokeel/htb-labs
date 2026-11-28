@@ -51,12 +51,14 @@ This repository is my personal collection of writeups for Hack The Box labs, wit
 | **VelvetThrone** | Hard | 11/05/2026 | **Still Active** |
 | **Chameleon** | Medium | 11/07/2026 | **Still Active** |
 | **CVenom** | Medium | 11/13/2026 | **Still Active** |
+| **Assistant** | Very Easy | 11/19/2026 | **Still Active** |
+| **Stonks** | Insane | 11/21/2026 | **Still Active** |
 
 #### Threat Hunting
 
 | Lab | Difficulty | Solve Date | Writeup |
 | :--- | :---: | :---: | :---: |
-| **TaskForce** | Easy | 10/09/2026 | **Still Active** |
+| **TaskForce** | Easy | 10/09/2026 | [Read →](Sherlocks/TaskForce/README.md) |
 
 #### Malware Analysis
 
@@ -66,9 +68,10 @@ This repository is my personal collection of writeups for Hack The Box labs, wit
 
 ### CTFs
 
-| Machine | Writeup |
-| :--- | :---: |
-| **Cap** | [Read →](CTFs/Cap) |
+| Machine | Difficulty | Solve Date | Writeup |
+| :--- | :---: | :---: | :---: |
+| **Cap** | Easy | N/A | [Read →](CTFs/Cap) |
+| **Enigma** | Easy | 11/24/2026 | **Still Active** |
 
 ---
 
