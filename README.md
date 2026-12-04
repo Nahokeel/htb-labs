@@ -40,7 +40,7 @@ This repository is my personal collection of writeups for Hack The Box labs, wit
 | **LogForge** | Medium | 09/07/2026 | [Read →](Sherlocks/LogForge/README.md) |
 | **Phantom** | Easy | 09/14/2026 | **Still Active** |
 | **CAMouflage** | Easy | 09/20/2026 | [Read →](Sherlocks/CAMouflage/README.md) |
-| **Opportunist** | Medium | 10/04/2026 | **Still Active** |
+| **Opportunist** | Medium | 10/04/2026 | [Read →](Sherlocks/Opportunist/README.md) |
 | **WhaleSecret** | Medium | 10/17/2026 | **Still Active** |
 | **PhantomBundle** | Hard | 10/19/2026 | **Still Active** |
 | **Arcadia'sCompromise** | Hard | 10/20/2026 | **Still Active** |
@@ -53,6 +53,7 @@ This repository is my personal collection of writeups for Hack The Box labs, wit
 | **CVenom** | Medium | 11/13/2026 | **Still Active** |
 | **Assistant** | Very Easy | 11/19/2026 | **Still Active** |
 | **Stonks** | Insane | 11/21/2026 | **Still Active** |
+| **Broken Tab** | Medium | 12/4/2026 | **Still Active** |
 
 #### Threat Hunting
 
